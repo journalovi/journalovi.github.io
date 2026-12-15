@@ -8,7 +8,9 @@ sidebar: false
 # TO UPDATE THIS PAGE:
 # 1. Add the "article" topic to any new articles on github. You may
 #    also need to add other topics (e.g. "visxai" for VISxAI papers).
-# 2. Re-render. Checkout the repo, delete the _freeze/under-review folder,
+# 2. Only repos whose description contains "UNDER REVIEW" are listed. When an
+#    article is published, change its repo description to the article title.
+# 3. Re-render. Checkout the repo, delete the _freeze/under-review folder,
 #    then re-render.
 
 library(gh)    # for accessing github API
@@ -54,6 +56,12 @@ make_article_links = function(repos) {
 repos = gh("/orgs/{org}/repos", org = "journalovi", type = "public", .limit = Inf)
 
 is_article = has_topic(repos, "article") & !has_topic(repos, "template")
+
+# only list articles still marked "UNDER REVIEW" in their repo description
+is_under_review = vapply(repos, FUN.VALUE = logical(1), \(repo) {
+  grepl("under review", repo$description %||% "", ignore.case = TRUE)
+})
+is_article = is_article & is_under_review
 is_visxai = has_topic(repos, "visxai")
 ```
 
