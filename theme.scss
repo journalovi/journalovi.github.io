@@ -144,3 +144,72 @@ h4, .h4 {
   padding-bottom: 0.75em;
   margin-top: 0.5em;
 }
+
+
+
+/* HOMEPAGE: latest articles and news (generated in index.qmd) */
+
+.recent-item {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.recent-item h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.15rem;
+}
+
+.recent-item p {
+  margin: 0;
+}
+
+.recent-thumb {
+  flex: 0 0 140px;
+}
+
+// article covers are cropped to fill the box; the JoVI logo is shown whole
+.recent-thumb img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid #dee2e6;
+  border-radius: 0.25rem;
+}
+
+.recent-thumb-logo img {
+  object-fit: contain;
+  padding: 1.25rem;
+}
+
+.recent-meta {
+  color: #6c757d;
+  font-size: 0.875rem;
+  margin-bottom: 0.4rem;
+}
+
+.recent-type {
+  display: inline-block;
+  margin-right: 0.25em;
+  padding: 0.1em 0.45em;
+  border: 1px solid $navbar-hl;
+  border-radius: 0.25rem;
+  color: $navbar-hl;
+  font-size: 0.7em;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.recent-type-article {
+  background-color: $navbar-hl;
+  color: white;
+}
+
+@media (max-width: 575px) {
+  .recent-thumb {
+    display: none;
+  }
+}

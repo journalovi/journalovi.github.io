@@ -58,7 +58,7 @@ To submit:
 
 ## Experimental ("Github") track {#experimental}
 
-The experimental track is an alternative submission and review process that manifests our [commitment to experimenting with review processes](index.qmd#ambitions). This track is less well-defined, in part because we wish it to evolve with authors as we use it.
+The experimental track is an alternative submission and review process that manifests our [commitment to experimenting with review processes](mission.qmd#ambitions). This track is less well-defined, in part because we wish it to evolve with authors as we use it.
 
 ### Submission format
 Papers on the "Github" track can be written in **any format that renders to standalone HTML + Javascript**. Some formats you might consider are:

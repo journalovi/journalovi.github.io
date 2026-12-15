@@ -1,87 +1,142 @@
 ---
 title: "The Journal of Visualization and Interaction"
-bibliography: biblio.bib
 subtitle: A [diamond open-access](https://en.wikipedia.org/wiki/Open_access#Diamond/platinum_OA) journal for the [InfoVis](http://ieeevis.org/) and [HCI](https://chi.acm.org/) communities.
-freeze: true
 sidebar: false
-format:
-  html:
-    filters:
-      - empty.lua
-    myrefs: ""
-  pdf:
-    link-citations: true
-    number-sections: false
-    myrefs: "References"
-    author:
-      - "[Lonni Besançon](https://lonnibesancon.me/), Linköping University"
-      - "[Florian Echtler](https://floe.butterbrot.org/), Aalborg University"
-      - "[Matthew Kay](https://www.mjskay.com/), Northwestern University"
-      - "[Chat Wacharamanotham](https://chatchavan.github.io), Swansea University"
+toc: false
+# re-run on every build so new articles show up without editing this page
+freeze: false
 ---
 
-## What is JoVI?
+```{=html}
+<script>
+// The full mission statement used to live on this page. Send old deep links
+// (e.g. journalovi.org/#ambitions) to their new home on the mission page.
+(function () {
+  var moved = ["open", "open-review", "knowledge", "humane", "ambitions", "acks"];
+  var hash = window.location.hash.slice(1);
+  if (moved.indexOf(hash) !== -1) {
+    window.location.replace("mission.html#" + hash);
+  }
+})();
+</script>
+```
 
-_The Journal of Visualization and Interaction_ (JoVI) is a venue for publishing scholarly work related to the fields of visualization and human-computer interaction. JoVI is a diamond open-access venue, i.e. a purely volunteer-driven effort that charges neither author nor subscription fees. Contributions to the journal include research in: 
+_The Journal of Visualization and Interaction_ (JoVI) publishes scholarly work on visualization and human-computer interaction. It is a volunteer-run venue that charges neither author nor subscription fees, and it is:
 
-* how people understand and interact with information and technology, 
-* innovations in interaction techniques, interactive systems, or tools,
-* systematic literature reviews, 
-* replication studies or reinterpretations of existing work,
-* research software packages for HCI and visualization,
-* and commentary on existing publications. 
+* **[Open by default](mission.qmd#open)**: open access, with open data, materials and reproducible code.
+* **[Openly reviewed](mission.qmd#open-review)**: submissions, reviews and discussions are public.
+* **[Focused on knowledge over novelty](mission.qmd#knowledge)**: we judge the credibility of claims and welcome [registered reports](registered-reports.qmd).
+* **[Humane](mission.qmd#humane)**: review is a collaborative back-and-forth that aims to improve the work, with no target rejection rate.
+* **[Experimental](mission.qmd#ambitions)**: we try out new article formats, including interactive articles, and new review processes.
 
-Cross-disciplinary work from other fields such as statistics or psychology, which is relevant to the fields of visualization or human-computer interaction is also welcome. 
+[Read our full mission statement →](mission.qmd)
 
-JoVI’s missions are the following:
-
-
-## Open by default {#open}
-
-JoVI strongly supports transparency and openness and implements it as a default to enable readers to scrutinize and build on the research [cf. @besanccon2021open;@chat2020transparency;@munafo2017manifesto;@mckiernan2016open]. All published manuscripts are **open access**. 
-For any empirical components, manuscripts must make all data and reasoning available in ways that invite scrutiny, so that subsequent researchers can assess claims, reuse methods and materials, and build upon findings.
-For any computational components, all code needs to be reproducible within a reasonable effort. When ethical concerns prevent submissions to meet these requirements, the manuscript must clearly describe the characteristics of these artifacts and adequately justify the tradeoff between openness and ethics.
-
-
-## Open review, comments, and continued conversation {#open-review}
-
-All submitted work, reviews, and discussions will by default be publicly available for other researchers to use. To encourage accountability, editors’ names are listed on the articles they accept, and reviewers may choose to be named or anonymous [cf. @ross2017open]. All submissions and their accompanying reviews and discussions remain accessible whether or not an article is accepted. To foster discussions that go beyond the initial reviewer/author exchanges, we welcome post-publication commentaries on articles. 
-
-
-## Knowledge over novelty {#knowledge}
-
-We prioritize how research advances knowledge rather than superficial novelty. Reviews aim to evaluate the credibility of a manuscript’s claims and the clarity of its evidence. Contributions of interaction techniques or interactive systems may meet this knowledge criterion through existence proofs. For empirical works, JoVI encourages **[registered reports](registered-reports.qmd)** [cf. @chambers2022past;@besancon2021rr;@nosek2014registered]—the reviewing of study plans prior to execution—and has [a process to support this type of contribution](registered-reports.qmd). The discourses on the merit of the manuscripts must be justified by evidence, credible literature, or cogent argument. 
-
-
-## A more humane process, respectful of everyone's time {#humane}
-
-JoVI respects the time and effort of both authors and reviewers, and aims for a collaborative, humane review process. To that end, JoVI does not publish a limited number of manuscripts and does not seek to have a certain rejection rate. Instead, review proceeds as a back and forth between authors and reviewers, with the goal of improving the work. Authors can expect that their submissions will not be rejected over easily fixable technicalities.
-
-
-## Ambitions: Experimental track for new article formats, review processes, and articles as living documents {#ambitions}
-
-In addition to the missions above, JoVI also aspires to be a platform for other improvements of scholarly communication. On an alternate, [optional submission track](submit.qmd#experimental), we will continually experiment with new article formats (including modern, interactive formats), new review processes, and articles as living documents. This experimentation will be motivated by re-conceptualizing peer review as a humane, constructive process aimed at improving work rather than gatekeeping.
-
-## Indexing
-
-JoVI is currently indexed at [CrossRef](https://search.crossref.org/?from_ui=yes&q=10.54337%2Fjovi.v1i1.7782),  [OpenAlex](https://openalex.org/sources/s4387289589), [Google Scholar](https://scholar.google.de/citations?view_op=view_citation&hl=en&sortby=pubdate&citation_for_view=sZssYagAAAAJ:1yQoGdGgb4wC), and [DOAJ](https://doaj.org/toc/2794-5502).
-
-## Acknowledgements {#acks}
-
-We would like to thank the following people (in alphabetical order) who provided input on earlier versions of our mission statement:
-Leilani Battle,
-Pierre Dragicevic,
-Jason Dykes,
-Niklas Elmqvist,
-Jean-Daniel Fekete,
-Maximilian Häussler,
-Steve Haroz,
-Yvonne Jansen,
-Tamara Munzner,
-Kimberly Quinn,
-Raphael Wimmer.
-
-# {{< meta myrefs >}}
-
-::: {#refs}
+::: {.grid}
+::: {.g-col-12 .g-col-md-4}
+### Read
+Browse the [current issue](https://journals.aau.dk/index.php/jovi/issue/current) or see [articles under review](under-review.qmd).
 :::
+::: {.g-col-12 .g-col-md-4}
+### Submit
+Find out [how to submit](submit.qmd) and read the [author guidelines](author-guide.qmd).
+:::
+::: {.g-col-12 .g-col-md-4}
+### Review
+Read the [reviewer guidelines](reviewer-guide.qmd) and our [code of conduct](code-of-conduct.qmd).
+:::
+:::
+
+## Latest articles and news
+
+```{r}
+#| echo: false
+#| results: asis
+# Latest articles and news: recently published articles (from the journal's
+# RSS feed, with cover images from the issue pages) mixed with the posts in
+# posts/, newest first. If the journal site can't be reached, only posts show.
+library(xml2)
+
+n_items = 8
+ojs = "https://journals.aau.dk/index.php/jovi"
+
+# Short plain-text teaser from an HTML abstract
+teaser = function(html, n_chars = 220) {
+  text = xml_text(read_html(paste0("<div>", html, "</div>")))
+  text = trimws(gsub("\\s+", " ", text))
+  # drop a leading structured-abstract label, e.g. "Introduction:"
+  text = sub("^(Introduction|Background|Motivation|Purpose|Objective|Context)[.:]?\\s+", "", text)
+  if (nchar(text) <= n_chars) return(text)
+  paste0(sub("\\s+\\S*$", "", substr(text, 1, n_chars)), "…")
+}
+
+articles = tryCatch({
+  # cover images only appear on issue tables of contents, in files named
+  # .../submission_<article id>_<file id>_coverImage...
+  issues = xml_attr(xml_find_all(read_html(paste0(ojs, "/issue/archive")), "//a[@href]"), "href")
+  covers = unlist(lapply(unique(grep("/issue/view/[0-9]+$", issues, value = TRUE)), \(url) {
+    xml_find_all(read_html(url), "//img[contains(@src, '_coverImage')]")
+  }), recursive = FALSE)
+  cover_ids = vapply(covers, \(img) sub(".*/submission_([0-9]+)_.*", "\\1", xml_attr(img, "src")), "")
+
+  feed = read_xml(paste0(ojs, "/gateway/plugin/WebFeedGatewayPlugin/rss2"))
+  ns = c(dc = "http://purl.org/dc/elements/1.1/")
+  lapply(xml_find_all(feed, "//item"), \(item) {
+    field = \(xpath) xml_text(xml_find_first(item, xpath, ns))
+    link = field("link")
+    cover = covers[cover_ids == sub(".*/article/view/([0-9]+).*", "\\1", link)]
+    list(
+      type = "Article",
+      title = field("title"),
+      href = link,
+      date = as.Date(strptime(field("pubDate"), "%a, %d %b %Y", tz = "UTC")),
+      author = field("dc:creator"),
+      description = teaser(field("description")),
+      image = if (length(cover)) xml_attr(cover[[1]], "src") else "images/jovi_logo.svg",
+      image_alt = if (length(cover)) xml_attr(cover[[1]], "alt") else ""
+    )
+  })
+}, error = \(e) {
+  message("Could not fetch recent JoVI articles: ", conditionMessage(e))
+  list()
+})
+
+posts = lapply(Sys.glob("posts/*/index.qmd"), \(file) {
+  meta = rmarkdown::yaml_front_matter(file)
+  if (isTRUE(meta$draft)) return(NULL)
+  list(
+    type = "News",
+    title = meta$title,
+    href = sub("\\.qmd$", ".html", file),
+    date = as.Date(meta$date),
+    author = meta$author,
+    description = meta$description,
+    # the JoVI logo is decorative, so posts get empty alt text
+    image = if (is.null(meta$image)) "images/jovi_logo.svg" else file.path(dirname(file), meta$image),
+    image_alt = if (is.null(meta$image)) "" else meta[["image-alt"]] %||% ""
+  )
+})
+
+items = Filter(Negate(is.null), c(articles, posts))
+items = head(items[order(-as.numeric(do.call(c, lapply(items, `[[`, "date"))))], n_items)
+
+esc = htmltools::htmlEscape
+html = vapply(items, FUN.VALUE = "", \(x) sprintf(
+  '<div class="recent-item">
+    <a class="recent-thumb%s" href="%s" aria-hidden="true" tabindex="-1"><img loading="lazy" src="%s" alt="%s"></a>
+    <div>
+      <h3 class="no-anchor"><span class="recent-type recent-type-%s">%s</span> <a href="%s">%s</a></h3>
+      <div class="recent-meta">%s%s</div>
+      <p>%s</p>
+    </div>
+  </div>',
+  if (grepl("jovi_logo", x$image)) " recent-thumb-logo" else "",
+  esc(x$href), esc(x$image), esc(x$image_alt, attribute = TRUE),
+  tolower(x$type), x$type, esc(x$href), esc(x$title),
+  format(x$date, "%b %e, %Y"), if (length(x$author)) paste0(" · ", esc(paste(x$author, collapse = ", "))) else "",
+  esc(x$description %||% "")
+))
+
+cat("```{=html}\n<div class=\"recent-items\">\n", html, "</div>\n```\n", sep = "\n")
+```
+
+[All articles →](https://journals.aau.dk/index.php/jovi/issue/archive) · [All news and posts →](news.qmd) · [RSS: news](news.xml), [articles](https://journals.aau.dk/index.php/jovi/gateway/plugin/WebFeedGatewayPlugin/rss2)

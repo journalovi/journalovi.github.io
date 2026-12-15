@@ -34,7 +34,7 @@ website:
         href: news.xml
         text: JoVI RSS
     left:
-      - href: index.qmd
+      - href: mission.qmd
         text: About
       - text: Articles
         menu:
